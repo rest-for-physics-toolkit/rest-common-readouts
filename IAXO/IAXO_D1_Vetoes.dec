@@ -5,7 +5,8 @@
 # veto (V<number>). Eight vetoes of the geometry are not mounted in the IAXOLab (Top L2 N4, Top L3 N4,
 # Front L1 to L3 N2 and N3; VXXX in the legacy map, placeholders 4900 to 4907): their lines are commented
 # out, so they give no signal (TRestDetectorLightCollectionProcess: hits without channel) but stay in the
-# geometry.
+# geometry. V32 (Back L3 N1, DAQ channel 4760) is mounted but gives no signal (disconnected or off: no pulse
+# in the run 346): commented out as well.
 # daqChannel physicalID
 4723	11	# Top L1 N1 V5
 4709	12	# Top L1 N2 V16
@@ -55,7 +56,7 @@
 4660	421	# Back L2 N1 V33
 4656	422	# Back L2 N2 V44
 4616	423	# Back L2 N3 V43
-4760	431	# Back L3 N1 V32
+# 4760	431	# Back L3 N1 V32
 4697	432	# Back L3 N2 V18
 4672	433	# Back L3 N3 V37
 4820	511	# Front L1 N1 V25

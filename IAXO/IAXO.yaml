@@ -23,8 +23,8 @@ readout:
 # (vetoSystem<Side>/vetoLayer<Side><layer>/veto<n>/scintillator), physical channel <side offset> +
 # 10 * <layer> + <n> (offsets: Top 0, Bottom 100, Right 200, Left 300, Back 400, Front 500), read at its light
 # guide (readoutVolume: the one of the same veto; the PMT is at its end, not in the geometry). Decoding
-# IAXO_D1_Vetoes.dec: the 52 vetoes mounted (the lines of the 8 others of the geometry are commented out:
-# no channel, no signal).
+# IAXO_D1_Vetoes.dec: the 51 vetoes read (the lines of the 8 not mounted and of V32, disconnected, are
+# commented out: no channel, no signal).
 vetoes:
   class: "TRestGDMLReadout"
   name: "IAXO_D1_Vetoes"

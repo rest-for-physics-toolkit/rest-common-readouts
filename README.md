@@ -1,5 +1,12 @@
 # rest-common-readouts
 
+**Archived.** The readouts of each project are now in its repository (`readouts/`):
+[juanangp/IAXO](https://github.com/juanangp/IAXO), [juanangp/AlphaCAMM](https://github.com/juanangp/AlphaCAMM)
+and [juanangp/rest-LO](https://github.com/juanangp/rest-LO). The static readouts used by the tests and the
+examples of rest-for-physics-toolkit (also TREX-DM) are in
+[rest-common-data](https://github.com/rest-for-physics-toolkit/rest-common-data) (`readouts/`, release v1.3).
+The releases of this repository stay available for the files that read them by URL.
+
 The detector readouts shared by the projects of
 [rest-for-physics-toolkit](https://github.com/rest-for-physics-toolkit/rest-framework) (AlphaCAMM,
 LiquidO...).
